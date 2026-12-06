@@ -1,4 +1,4 @@
-<img width="1600" height="719" alt="WhatsApp Image 2026-12-06 at 8 48 03 PM" src="https://github.com/user-attachments/assets/85bcf589-9f69-498b-89a8-ece2efd87dba" />## EXPERIMENT NO. 3 – STAIRCASE WIRING
+## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
 | **Name:*GOKUL PRASAD L* | | **Reg. No.:*26018973* | |
 |---|---|---|---|
